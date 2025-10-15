@@ -36,6 +36,18 @@ public class Autonomous2 extends LinearOpMode {
     static final double DRIVE_SPEED = 0.6;
     static final double TURN_SPEED = 0.5;
 
+    public void initAprilTag() {
+        myAprilTagProcessor = new AprilTagProcessor.Builder()
+                .setDrawAxes(true)
+                .setDrawTagID(true)
+                .build();
+
+        myVisionPortal = new VisionPortal.Builder()
+                .setCamera(hardwareMap.get(WebcamName.class, "webcam")) // make sure config name is "webcam"
+                .setCameraResolution(new Size(640, 480)) // optional, smoother framerate
+                .addProcessor(myAprilTagProcessor)
+                .build();
+    }
     @Override
     public void runOpMode() {
 
@@ -123,18 +135,7 @@ public class Autonomous2 extends LinearOpMode {
     // ----------------------------
 // AprilTag setup
 // ----------------------------
-    public void initAprilTag() {
-        myAprilTagProcessor = new AprilTagProcessor.Builder()
-                .setDrawAxes(true)
-                .setDrawTagID(true)
-                .build();
 
-        myVisionPortal = new VisionPortal.Builder()
-                .setCamera(hardwareMap.get(WebcamName.class, "webcam")) // make sure config name is "webcam"
-                .setCameraResolution(new Size(640, 480)) // optional, smoother framerate
-                .addProcessor(myAprilTagProcessor)
-                .build();
-    }
 
     // ----------------------------
 // Encoder drive utility
