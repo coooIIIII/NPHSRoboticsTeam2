@@ -711,7 +711,7 @@ This is a bug fix only release to address the following four issues.
 ### Enhancements and New Features
 * Adds support for external libraries to OnBotJava and Blocks.
     * Upload .jar and .aar files in OnBotJava.
-      * Known limitation - RobotController device must be running Android 7.0 or greater.
+      * Known limitation - org.firstinspires.ftc.teamcode.RobotController device must be running Android 7.0 or greater.
       * Known limitation - .aar files with assets are not supported.
     * External libraries can provide support for hardware devices by using the annotation in the
       com.qualcomm.robotcore.hardware.configuration.annotations package.
@@ -1111,7 +1111,7 @@ Version 5.5 requires Android Studio 4.0 or later.
     * To show the stream on the DS, initialize **but do not run** a stream-enabled opmode, select the Camera Stream option in the DS menu, and tap the image to refresh. This feature is automatically enabled when using Vuforia or TFOD—no additional RC configuration is required for typical use cases. To hide the stream, select the same menu item again.
     * Note that gamepads are disabled and the selected opmode cannot be started while the stream is open as a safety precaution.
     * To use custom streams, consult the API docs for `CameraStreamServer#setSource` and `CameraStreamSource`.
-* Adds many Star Wars sounds to RobotController resources.
+* Adds many Star Wars sounds to org.firstinspires.ftc.teamcode.RobotController resources.
 * Added Skystone Sounds Chooser Sample Program.
 * Switches out startup, connect chimes, and error/warning sounds for Star Wars sounds
 * Updates OnBot Java to use a WebSocket for communication with the robot
@@ -1259,7 +1259,7 @@ Changes include:
     - Added an external sample OpMode that demonstrates localization using 2018-2019 (Rover Ruckus presented by QualComm) Vuforia targets.
     - Added an external sample OpMode that demonstrates how to use the REV Robotics 2m Laser Distance Sensor.
     - Added an external sample OpMode that demonstrates how to use the REV Robotics Blinkin LED Controller.
-    - Re-categorized external Java sample OpModes to "TeleOp" instead of "Autonomous".
+    - Re-categorized external Java sample OpModes to "TeleOp" instead of "org.firstinspires.ftc.teamcode.Autonomous".
 
 Known issues:
  * Initial support for UVC compatible cameras
@@ -1285,7 +1285,7 @@ Changes include:
  * Blocks Changes
      - Uses updated Google Blockly software to allow users to edit their OpModes on Apple iOS devices (including iPad and iPhone).
      - Improvement in Blocks tool to handle corrupt OpMode files.
-     - Autonomous OpModes should no longer get switched back to tele-op after re-opening them to be edited.
+     - org.firstinspires.ftc.teamcode.Autonomous OpModes should no longer get switched back to tele-op after re-opening them to be edited.
      - The system can now detect type mismatches during runtime and alert the user with a message on the Driver Station.
  * Updated javadoc documentation for setPower() method to reflect correct range of values (-1 to +1).
  * Modified VuforiaLocalizerImpl to allow for user rendering of frames
@@ -1421,7 +1421,7 @@ Please note, however, that version 3.00 is considered "alpha" code.  This code i
 
 Changes include:
  * Major rework of sensor-related infrastructure.  Includes rewriting sensor classes to implement synchronous I2C communication.
- * Fix to reset Autonomous timer back to 30 seconds.
+ * Fix to reset org.firstinspires.ftc.teamcode.Autonomous timer back to 30 seconds.
  * Implementation of specific motor profiles for approved 12V motors (includes Tetrix, AndyMark, Matrix and REV models).
  * Modest improvements to enhance Wi-Fi P2P pairing.
  * Fixes telemetry log addition race.
@@ -1530,7 +1530,7 @@ Changes include:
      - Added logging when a blocks file is read/written.
      - Fixed bug to properly render blocks even if missing devices from configuration file.
      - Added support for additional characters (not just alphanumeric) for the block file names (for download and upload).
-     - Added support for OpMode flavor (“Autonomous” or “TeleOp”) and group.
+     - Added support for OpMode flavor (“org.firstinspires.ftc.teamcode.Autonomous” or “TeleOp”) and group.
   * Changes to Samples to prevent tutorial issues.
   * Incorporated suggested changes from public pull 216 (“Replace .. paths”).
   * Remove Servo Glitches when robot stopped.
